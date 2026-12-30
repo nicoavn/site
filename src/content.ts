@@ -140,7 +140,7 @@ export const caseStudies: CaseStudy[] = [
         body: "Engineered core frontend and backend services for a B2B lending portal using React, TypeScript, Node.js (Koa), and OpenAPI 3. Built modular UI components in Storybook.",
       },
       {
-        name: "Studproof & marketplace clients",
+        name: "Shootproof & marketplace clients",
         body: "Developed asynchronous backend services, integration suites (Playwright, Cypress), and Google Photos SDK workflows. Managed database migrations via Alembic.",
       },
     ],
